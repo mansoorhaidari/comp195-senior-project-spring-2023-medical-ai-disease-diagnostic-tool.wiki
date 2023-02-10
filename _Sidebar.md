@@ -1,6 +1,6 @@
 **Wiki**
 
-*[home]()
+* [home]()
 
 **Getting Started on Windows**
 
