@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/mansoorhaidari/comp195-senior-project-spring-2023-medical-ai-disease-diagnostic-tool/wiki)
 
-## Welcome 
+# Welcome 
 # Medical AI - Disease diagnostic tool
 The future of healthcare is here, and it's called Medical AI. This cutting-edge technology is transforming the way diseases are diagnosed and treated, offering new hope for those in need of medical care. One of its key applications is in the development of disease diagnostic tools, which use AI to analyze a wealth of patient data and identify patterns that can improve diagnoses. With the ability to analyze medical images, symptoms, and past medical history, these tools are helping healthcare professionals make faster and more accurate diagnoses, leading to improved treatment options and better outcomes for patients. Here are just a few of the ways Medical AI is making a difference:
 
